@@ -15,6 +15,7 @@
        * output: 3*N feature extraction
     * Features that can be extract
        * Color
+          * Color Clustering
           * Per RGB channel analysis
        * Texture
        * Shape (most important)
@@ -30,16 +31,18 @@
              * Structural Descriptors?
          * SIFT
 
-
 * Machine Learning
     * Function to compare different methods of evaluation with ROC curve
     * looks for best values
 
 ### Tasks
 
+Literature Review and potential code development
+ 
 |                       Task                          	|          ETA         	| Owner     	|
 |:---------------------------------------------------:	|----------------------	|-----------	|
-|  Feature extraction for Shape                         |                      	|           	|
-|  Feature extraction for Texture	                |                      	|           	|
-|  Literature Review                                    |                      	|           	|
+|  Literature review of Shape Descriptors               |           03-09       |    Edwing   	|
+|  Literature review of Color Descriptors               |           03-09       |    Yusuf   	|
+|  Literature review of Texture Descriptors             |           03-09       |    Yusuf   	|
+|  Literature review of SIFT Descriptors                |           03-09       |    Edwing   	|
 
