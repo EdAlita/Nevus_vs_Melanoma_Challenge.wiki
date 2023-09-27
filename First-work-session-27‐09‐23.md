@@ -10,7 +10,6 @@
     * function type: 
        * input: image
        * output: 1*N feature extraction
-    * Put label per image
     * Features that can be extract
        * Color 
        * Texture
