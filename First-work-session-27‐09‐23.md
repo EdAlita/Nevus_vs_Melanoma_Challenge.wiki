@@ -3,6 +3,8 @@
 * Initial commit
 * Dataset access **yusuf**
 * Pre-processing?
+  * ROI
+  * Super Pixel
   * We can work in this for making a better result in the Machine Learning
 * Feature Extraction
   * Create code for the feature matrix creation
