@@ -16,13 +16,26 @@
        * Color 
        * Texture
        * Shape (most important)
-* Machine Learning
+       * Features we can try
+          * GLCM
+             * angles 0, 45, 90, 135
+             * distance 1 and 3 ? 
+             * Energy, Homogeneity, Inverse, Probability, Energy, Entropy, Contrast, Correlation
+          * LBP
+          * Geometrical
+             * Topological
+             * Geometric
+             * Structural Descriptors?
 
-## Tasks
+* Machine Learning
+    * Function to compare different methods of evaluation with ROC curve
+    * looks for best values
+
+### Tasks
 
 |                       Task                          	|          ETA         	| Owner     	|
 |:---------------------------------------------------:	|----------------------	|-----------	|
-|                                                     	|                      	|           	|
-|                                                     	|                      	|           	|
-|                                                     	|                      	|           	|
+|  Feature extraction for Shape                         |                      	|           	|
+|  Feature extraction for Texture	                |                      	|           	|
+|  Literature Review                                    |                      	|           	|
 
