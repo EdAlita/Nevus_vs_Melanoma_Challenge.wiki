@@ -24,6 +24,8 @@
              * Topological
              * Geometric
              * Structural Descriptors?
+         * SIFT
+
 
 * Machine Learning
     * Function to compare different methods of evaluation with ROC curve
