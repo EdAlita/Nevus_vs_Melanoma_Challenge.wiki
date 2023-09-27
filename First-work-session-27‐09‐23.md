@@ -1,4 +1,3 @@
-## First work session 27-09-23
 
 ### The things to do
 * Initial commit
