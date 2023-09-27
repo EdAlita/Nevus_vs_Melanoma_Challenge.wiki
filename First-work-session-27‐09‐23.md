@@ -4,6 +4,7 @@
 * Dataset access **yusuf**
 * Pre-processing?
   * ROI
+  * Color Spaces (with brown)
   * Super Pixel
   * We can work in this for making a better result in the Machine Learning
 * Feature Extraction
@@ -11,9 +12,10 @@
   * code for feature specific extraction
     * function type: 
        * input: image
-       * output: 1*N feature extraction
+       * output: 3*N feature extraction
     * Features that can be extract
-       * Color 
+       * Color
+          * Per RGB channel analysis
        * Texture
        * Shape (most important)
        * Features we can try
