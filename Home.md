@@ -1,1 +1,3 @@
-Welcome to the Nevus_vs_Melanoma_Challenge wiki!
+# Welcome to the Nevus vs. Others Challenge wiki!
+
+It is a binary challenge!!
