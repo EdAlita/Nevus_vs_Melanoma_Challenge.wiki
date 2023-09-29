@@ -10,7 +10,7 @@ ABCD criteria (CI) | ABCD rule of dermoscopy (DI) | Descriptor (CI) | Descriptor
 -- | -- | -- | --
 (A) Asymmetry: the overall shape of the lesion | (A) Asymmetry: contour, colors, and structures | Shape Descriptors (moments) | Measure to asymmetry, homogeneity.
 (B) Border irregularity: ill-defined and irregular borders | (B) Border sharpness: abrupt cut-off of pigment pattern | Gradient + Entropy | Boundary thickness 
-(C) Color variegation: colors are non-uniform | (C) Color variegation: presence of 6 defined colors | Histogram per channel | New color space in 6 dim
+(C) Color variegation: colors are non-uniform | (C) Color variegation: presence of 6 defined colors | Histogram per channel | New color space in 6 dim*
 (D) Diameter: ≥6 mm | (D) Differential structures: the presence of 5 differential structures | Shape Descriptors (radius) | - 
 
 
@@ -24,6 +24,15 @@ Glasgow 7-point checklist (CI)	| 7-point checklist (DI) | Descriptor (CI) | Desc
 (6) Crusting or bleeding		| (6) Irregular blotches | - | ?
 (7) Sensory change		|  (7) Regression structures | - | - 
 
+*Six possible colors of a lesion on the RGB color space.
+Color | Red | Green | Blue
+-- | -- | -- | --
+White | 1 | 1 | 1
+Red  | 0.8 | 0.2 | 0.2
+Light brown | 0.6 | 0.4|  0
+Dark brown | 0.2 | 0 | 0
+Blue-gray | 0.2 | 0.6|  0.6
+Black | 0 |0 | 0 
 
 ### References 
 
