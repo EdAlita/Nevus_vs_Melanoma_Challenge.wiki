@@ -1,1 +1,1 @@
-Work Sessions
+University of Girona, Medical Imaging and Applications @ 2023 - 2024
