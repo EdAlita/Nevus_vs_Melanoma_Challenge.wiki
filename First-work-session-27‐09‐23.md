@@ -37,12 +37,12 @@
 
 ### Tasks
 
-Literature Review and potential code development
+Literature Review and Potential Code Development
  
-|                       Task                          	|          ETA         	| Owner     	|
+|                       Literature Review Tasks                  	|          ETA         	| Owner     	|
 |:---------------------------------------------------:	|----------------------	|-----------	|
-|  Literature review of Shape Descriptors               |           03-09       |    Edwing   	|
-|  Literature review of Color Descriptors               |           03-09       |    Yusuf   	|
-|  Literature review of Texture Descriptors             |           03-09       |    Yusuf   	|
-|  Literature review of SIFT Descriptors                |           03-09       |    Edwing   	|
+|  Shape Descriptors               |           03-09       |    Edwing   	|
+|  Color Descriptors               |           03-09       |    Yusuf   	|
+|  Texture Descriptors             |           03-09       |    Yusuf   	|
+|  SIFT Descriptors                |           03-09       |    Edwing   	|
 
