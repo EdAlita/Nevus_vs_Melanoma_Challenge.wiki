@@ -1,6 +1,6 @@
 ### TODO:  We will review and list successful methods used in the literature.
 
-#### An Identification Method of Feature Interpretation for Melanoma Using Machine Learning
+** An Identification Method of Feature Interpretation for Melanoma Using Machine Learning **
 
     - ISIC Database
     - Preprocessing: 
