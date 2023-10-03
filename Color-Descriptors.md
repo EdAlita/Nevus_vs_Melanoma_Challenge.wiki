@@ -1,0 +1,1 @@
+Discuss the candidates and/or baseline methods for the challenge.
