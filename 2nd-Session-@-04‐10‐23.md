@@ -14,7 +14,7 @@ https://www.sciencedirect.com/science/article/pii/S1319157818310309
 
 
 #### k-means Clustering:
-- https://www.mdpi.com/2076-3417/13/18/10076
-
+- k-means (try to replace with superpixels): https://www.mdpi.com/2076-3417/13/18/10076
+- JSEG: https://www.researchgate.net/publication/337324749_Region-based_active_contour_JSEG_fusion_technique_for_skin_lesion_segmentation_from_dermoscopic_images or the main paper http://www.sbai2013.ufc.br/pdfs/5760.pdf
 
 
