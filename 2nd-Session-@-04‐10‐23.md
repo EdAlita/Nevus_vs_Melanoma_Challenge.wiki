@@ -6,7 +6,14 @@ https://www.sciencedirect.com/science/article/pii/S1319157818310309
 
 ## Preprocessing
 
-Hair Removal: https://www.sciencedirect.com/science/article/pii/S0895611109000056?via%3Dihub
+### Hair Removal Techniques:
 
-k-means Clustering: https://www.mdpi.com/2076-3417/13/18/10076
+- https://www.sciencedirect.com/science/article/pii/S0895611109000056?via%3Dihub
+- https://faculty.uca.edu/ecelebi/documents/BSPC_2011.pdf
+
+
+### k-means Clustering:
+- https://www.mdpi.com/2076-3417/13/18/10076
+
+
 
