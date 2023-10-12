@@ -11,9 +11,7 @@ The steps are as follows.
 
 2. Rough detection of hairs. 
  
-     a) Match-filtering with the (first) derivative of Gaussian (MF-DOG) [2]. The formula is given as follows.
-
-![resim](https://github.com/EdAlita/Nevus_vs_Melanoma_Challenge/assets/45808617/e643805b-6af1-4aa2-9846-466b8e5ca6e5)
+     a) Match-filtering with the (first) derivative of Gaussian (MF-DOG) [2]. The formula is given as follows. ![resim](https://github.com/EdAlita/Nevus_vs_Melanoma_Challenge/assets/45808617/e643805b-6af1-4aa2-9846-466b8e5ca6e5)
 
      b) Self-adaptive thresholding for initial rough detection.
 
