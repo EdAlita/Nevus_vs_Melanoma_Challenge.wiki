@@ -29,6 +29,9 @@ The steps are as follows.
 
 
 > [1] Abbas Q, Garcia IF, Emre Celebi M, Ahmad W. A feature-preserving hair removal algorithm for dermoscopy images. Skin Res Technol. 2013 Feb;19(1):e27-36. doi: 10.1111/j.1600-0846.2011.00603.x. Epub 2011 Dec 28. PMID: 22211360.
+
 > [2] S. Chaudhuri, S. Chatterjee, N. Katz, M. Nelson, and M. Goldbaum, "Detection of blood vessels in retinal images using two-dimensional matched filters," in IEEE Transactions on Medical Imaging, vol. 8, no. 3, pp. 263-269, Sept. 1989, doi: 10.1109/42.34715
+
 > [3] Haralick, Robert. (1974). A Measure for Circularity of Digital Figures. Systems, Man and Cybernetics, IEEE Transactions on. SMC-4. 394 - 396. 10.1109/TSMC.1974.5408463. 
+
 > [4] Bornemann, Folkmar & März, Tom. (2007). Fast Image Inpainting Based on Coherence Transport. Journal of Mathematical Imaging and Vision. 28. 259-278. 10.1007/s10851-007-0017-6. 
