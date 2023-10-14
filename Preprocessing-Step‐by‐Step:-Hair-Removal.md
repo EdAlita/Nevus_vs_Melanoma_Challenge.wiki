@@ -23,7 +23,7 @@ The steps are as follows.
 
 4. Superimposing (simply overlaying) the detected hairs.
 
-5. Fast marching inpainting technique following [4].
+5. Fast marching inpainting technique following [4] (practically hard to implement, so we will implement TELEA) .
 
 
 > [1] Abbas Q, Garcia IF, Emre Celebi M, Ahmad W. A feature-preserving hair removal algorithm for dermoscopy images. Skin Res Technol. 2013 Feb;19(1):e27-36. doi: 10.1111/j.1600-0846.2011.00603.x. Epub 2011 Dec 28. PMID: 22211360.
